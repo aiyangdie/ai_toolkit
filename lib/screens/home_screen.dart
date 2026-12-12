@@ -78,12 +78,12 @@ class _DashboardTab extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final tools = [
-      _QuickTool('计算器', Icons.calculate, const CalculatorScreen()),
-      _QuickTool('单位换算', Icons.swap_horiz, const ConverterScreen()),
-      _QuickTool('倒计时', Icons.timer_outlined, const CountdownScreen()),
-      _QuickTool('密码生成', Icons.key, const PasswordGeneratorScreen()),
-      _QuickTool('JSON格式化', Icons.data_object, const JsonFormatterScreen()),
+    const tools = [
+      _QuickTool('计算器', Icons.calculate, CalculatorScreen()),
+      _QuickTool('单位换算', Icons.swap_horiz, ConverterScreen()),
+      _QuickTool('倒计时', Icons.timer_outlined, CountdownScreen()),
+      _QuickTool('密码生成', Icons.key, PasswordGeneratorScreen()),
+      _QuickTool('JSON格式化', Icons.data_object, JsonFormatterScreen()),
     ];
 
     return ListView(
@@ -138,12 +138,12 @@ class _ToolsTab extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final items = [
-      _ToolItem('计算器', '四则运算', Icons.calculate, const CalculatorScreen()),
-      _ToolItem('单位换算', '长度/重量/温度', Icons.swap_horiz, const ConverterScreen()),
-      _ToolItem('倒计时', '番茄钟计时', Icons.timer_outlined, const CountdownScreen()),
-      _ToolItem('密码生成', '安全随机密码', Icons.key, const PasswordGeneratorScreen()),
-      _ToolItem('JSON格式化', '美化/压缩', Icons.data_object, const JsonFormatterScreen()),
+    const items = [
+      _ToolItem('计算器', '四则运算', Icons.calculate, CalculatorScreen()),
+      _ToolItem('单位换算', '长度/重量/温度', Icons.swap_horiz, ConverterScreen()),
+      _ToolItem('倒计时', '番茄钟计时', Icons.timer_outlined, CountdownScreen()),
+      _ToolItem('密码生成', '安全随机密码', Icons.key, PasswordGeneratorScreen()),
+      _ToolItem('JSON格式化', '美化/压缩', Icons.data_object, JsonFormatterScreen()),
     ];
 
     return ListView.separated(

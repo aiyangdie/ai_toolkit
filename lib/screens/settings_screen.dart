@@ -30,33 +30,18 @@ class SettingsScreen extends StatelessWidget {
         Text('外观', style: Theme.of(context).textTheme.titleMedium),
         const SizedBox(height: 8),
         Card(
-          child: Column(
-            children: [
-              RadioListTile<ThemeMode>(
-                title: const Text('跟随系统'),
-                value: ThemeMode.system,
-                groupValue: settings.themeMode,
-                onChanged: (v) {
-                  if (v != null) settings.setThemeMode(v);
-                },
-              ),
-              RadioListTile<ThemeMode>(
-                title: const Text('浅色'),
-                value: ThemeMode.light,
-                groupValue: settings.themeMode,
-                onChanged: (v) {
-                  if (v != null) settings.setThemeMode(v);
-                },
-              ),
-              RadioListTile<ThemeMode>(
-                title: const Text('深色'),
-                value: ThemeMode.dark,
-                groupValue: settings.themeMode,
-                onChanged: (v) {
-                  if (v != null) settings.setThemeMode(v);
-                },
-              ),
-            ],
+          child: RadioGroup<ThemeMode>(
+            groupValue: settings.themeMode,
+            onChanged: (v) {
+              if (v != null) settings.setThemeMode(v);
+            },
+            child: const Column(
+              children: [
+                RadioListTile<ThemeMode>(title: Text('跟随系统'), value: ThemeMode.system),
+                RadioListTile<ThemeMode>(title: Text('浅色'), value: ThemeMode.light),
+                RadioListTile<ThemeMode>(title: Text('深色'), value: ThemeMode.dark),
+              ],
+            ),
           ),
         ),
         const SizedBox(height: 16),

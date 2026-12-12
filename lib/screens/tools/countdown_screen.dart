@@ -82,7 +82,7 @@ class _CountdownScreenState extends State<CountdownScreen> {
                 alignment: WrapAlignment.center,
                 children: _presets
                     .map((m) => ActionChip(
-                          label: Text('${m}分钟'),
+                          label: Text('$m分钟'),
                           onPressed: () => setState(() {
                             _minutes = m;
                             _seconds = 0;

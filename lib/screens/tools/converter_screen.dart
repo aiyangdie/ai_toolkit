@@ -61,7 +61,7 @@ class _ConverterScreenState extends State<ConverterScreen>
             children: [
               Expanded(
                 child: DropdownButtonFormField<int>(
-                  value: _fromIndex,
+                  initialValue: _fromIndex,
                   decoration: const InputDecoration(
                     labelText: '从',
                     border: OutlineInputBorder(),
@@ -83,7 +83,7 @@ class _ConverterScreenState extends State<ConverterScreen>
               ),
               Expanded(
                 child: DropdownButtonFormField<int>(
-                  value: _toIndex,
+                  initialValue: _toIndex,
                   decoration: const InputDecoration(
                     labelText: '到',
                     border: OutlineInputBorder(),
@@ -155,7 +155,7 @@ class _ConverterScreenState extends State<ConverterScreen>
             children: [
               Expanded(
                 child: DropdownButtonFormField<int>(
-                  value: _fromIndex.clamp(0, 2),
+                  initialValue: _fromIndex.clamp(0, 2),
                   decoration: const InputDecoration(
                     labelText: '从',
                     border: OutlineInputBorder(),
@@ -170,7 +170,7 @@ class _ConverterScreenState extends State<ConverterScreen>
               const SizedBox(width: 12),
               Expanded(
                 child: DropdownButtonFormField<int>(
-                  value: _toIndex.clamp(0, 2),
+                  initialValue: _toIndex.clamp(0, 2),
                   decoration: const InputDecoration(
                     labelText: '到',
                     border: OutlineInputBorder(),
